@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+body{
+   background-image: url("../img/fundo.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    overflow-y: hidden;
+}
+nav{ border: solid;
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+
+}
+
+.login{
+    width: 420px;
+    height: 500px;
+    background: transparent;
+    border: 2px solid;
+    border-radius: 25px;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px;
+
+     /*transição incluido*/
+     
+ 
+}
+
+.titulo h1 {  
+    color: black;
+    font-size: 36px;
+    text-align: center;
+    }
+.forms{ 
+        position: relative;
+        width: 100%;
+        height: 50px;
+        margin: 90px 0px;
+        
+    }
+.forms input{ 
+    width: 85%;
+    background-color: transparent ;
+    border: 1px solid;
+    border-radius: 25px;
+    outline: none;
+    font-size: 16px;
+    color: black;
+    padding: 20px 45px 20px 20px;
+}
+.forms input::placeholder{
+    color:black;
+    font-weight: bolder;
+}
+.forms img{
+    position: absolute;
+    right: 20px;
+    bottom: 1px;
+    cursor: pointer;
+}
+#imgseta{ 
+    position: absolute;
+    top:90px;
+    cursor: pointer;
+}
+#enviar{
+    margin-top: 10%;
+    width: 25%;
+    height: auto;
+    padding: 19px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0px 2px 7px 3px blue;
+}
+#enviar:hover{
+    background-color: rgba(0, 0, 255, 0.827);
+    color: white;
+    border: none;
+    font-weight: bold;
+    transform: scale(105%);
+    cursor: pointer;
+}
+
+
+.seta{ 
+    position: relative;
+    right: -96%;
+    bottom: 0px;
+    
+  
+    width: 44px;
+    height:auto;
+    
+    background-color: rgba(0, 0, 255, 0.443);
+    border-radius: 40% 50% 50% 50%;
+    box-shadow: 0px 0px 0px 5px rgba(0, 0, 255, 0.616);
+}
+.seta #img{
+    position: static;
+    width: 40px;
+}
+.seta:hover{
+    transform: scale(107%);
+    color: white;
+}
+
+

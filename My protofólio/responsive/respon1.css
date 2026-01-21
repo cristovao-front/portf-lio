@@ -1,0 +1,85 @@
+
+@media (max-width: 1187px){
+    .projeto img{
+        display: none;
+    }
+}
+@media (max-width: 979px){
+    .meutop{
+        position: static;
+    }
+    
+}
+@media (max-width: 942px){
+
+    .rodape{ 
+        justify-content: center;
+        position: absolute;
+        margin-top: 150px;
+        flex-direction: row;
+        flex: 100%;
+        width: 100%;
+        text-decoration: overline;
+        gap: 60px;
+
+    }
+    .rodape a{ 
+         display: flex;
+        margin: 0;
+        align-items: center;
+    }
+
+      header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+  }
+    .minhainfo{
+        margin: 0;
+        width: 100%;
+        
+    }
+}
+
+@media (max-width: 689px){
+    .temaprojeto{ 
+        font-size: 14px;
+        margin: 90px;
+    }
+
+    .setacima{
+        display: none;
+    }
+    .info2{
+        display: flex;
+        flex-wrap: wrap;
+         width: auto;
+         height: 50px;
+    }
+    .info2 p{
+       padding: 10px;
+    }
+
+    footer{
+        display: flex;
+    }
+
+   .rodape {
+        gap: 0;
+        width: auto;
+    }
+    .rodape a{ 
+        margin-bottom: 5px;
+    }
+    .rodape img{
+        margin-left:15px ;
+    }
+
+}
+@media(max-width:528px){
+        .rodape {
+            flex-direction: column-reverse;
+            text-transform:lowercase;
+        }
+}
